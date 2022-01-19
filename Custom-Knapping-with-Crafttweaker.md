@@ -11,3 +11,7 @@ then you add Recipes using the following method
 // knapping.addRecipe(String registryName, String knappingName, IItemStack output, boolean outputSlotRequired, String... pattern);
 knapping.addRecipe("test", "rotten_flesh", <minecraft:leather>, true, " XXX ", "XXXXX", "XXXXX", "XXXXX", " XXX ");
 ```
+**The Knapping Type need to be registered before you add the recipe! I suggest putting it at the top of the script after the imports.**
+## How do you add the textures for the knapping?
+Make sure you have the Resource Loader mod.
+put the textures in : `assets/tfctweaker/textures/gui/knappingName_button.png` and `assets/tfctweaker/textures/gui/knappingName_button_disabled.png` where knappinName is the knapping name.
