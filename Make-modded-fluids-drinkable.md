@@ -1,6 +1,4 @@
 # Fluids
-
-## Package
 ```zenscript
 import mods.tfctweaker.fluids;
 
