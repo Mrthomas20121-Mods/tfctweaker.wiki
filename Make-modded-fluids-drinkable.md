@@ -1,8 +1,8 @@
 ```zenscript
 import mods.tfctweaker.fluids;
 
-fluids.makeDrinkable(ILiquidStack liquid,float thirst);
-fluids.makeDrinkable(ILiquidStack liquid,float thirst, String potion, int duration, int level);
+// fluids.makeDrinkable(ILiquidStack liquid,float thirst);
+// fluids.makeDrinkable(ILiquidStack liquid,float thirst, String potion, int duration, int level);
 
 // example
 fluids.makeDrinkable(<liquid:lava>, -100);
